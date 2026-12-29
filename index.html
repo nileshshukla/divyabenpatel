@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,7 +10,7 @@
 <style>
   /* ============================================================
      CONCEPT 3 v2 - "Achievement Moments" · pharma-modern edition
-     Dark-first, glassmorphism, animated molecules, glowing
+     Light theme only, glassmorphism, animated molecules, glowing
      scroll-fill timeline. Narrative feed of career moments.
      ============================================================ */
 
@@ -304,7 +304,6 @@
   <div class="nav-links">
     <a href="#moments">Moments</a>
     <a href="#contact">Contact</a>
-    <button class="toggle" id="themeBtn">☀️ Light</button>
   </div>
 </div></nav>
 
@@ -342,7 +341,7 @@
 <footer id="contact">
   <div class="wrap">
     <h2>Let's connect</h2>
-    <p><a href="https://www.linkedin.com/in/divya-patel-ms-asq-cqa-ssgb-57b9aa27/" target="_blank" rel="noopener">LinkedIn</a> · <a href="#">Email</a></p>
+    <p><a href="https://www.linkedin.com/in/divya-patel-ms-asq-cqa-cssgb-57b9aa27/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:divp123ster@gmail.com">Email</a></p>
     <p style="margin-top:22px;font-size:13px;opacity:.7;">© 2026 Divya Patel</p>
   </div>
 </footer>
@@ -535,14 +534,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeLb();
   if (e.key === 'ArrowLeft') stepLb(-1);
   if (e.key === 'ArrowRight') stepLb(1);
-});
-
-/* ---- Theme toggle (dark-first) ---- */
-const root = document.documentElement, btn = document.getElementById('themeBtn');
-btn.addEventListener('click', () => {
-  const dark = root.getAttribute('data-theme') === 'dark';
-  root.setAttribute('data-theme', dark ? 'light' : 'dark');
-  btn.textContent = dark ? '🌙 Dark' : '☀️ Light';
 });
 
 renderFeed('All');
